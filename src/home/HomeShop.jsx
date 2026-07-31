@@ -21,8 +21,8 @@ const HomeShop = ({ shop }) => {
         </div>
 
         {/* Shared grid for mobile & desktop */}
-        <div className="hidden sm:grid grid-cols-3 gap-0 sm:gap-3 sm:px-3 sm:py-3 sm:bg-gray-100/50">
-          {shop.articles?.slice(0, 3).map((article) => (
+        <div className="hidden sm:grid grid-cols-2 gap-0 sm:gap-3 sm:px-3 sm:py-3 sm:bg-gray-100/50">
+          {shop.articles?.slice(0, 2).map((article) => (
             <img
               key={article.id}
               className="w-full aspect-square object-cover sm:rounded-md sm:hover:scale-105 sm:transition-transform sm:duration-300"

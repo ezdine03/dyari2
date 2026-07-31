@@ -154,7 +154,7 @@ const HomeShops = () => {
       <div className="sm:mt-0 sm:mx-2 ">
         <ShopsHeader />
         {data?.shops?.length > 0 ? (
-          <div className="lg:grid-cols-2 md:grid-cols-2 grid grid-cols-1 sm:gap-x-6 sm:gap-y-6">
+          <div className="lg:grid-cols-3 md:grid-cols-2 grid grid-cols-1 sm:gap-x-6 sm:gap-y-6">
             {data?.shops?.map((shop) => (
               <HomeShop key={shop.id} shop={shop} />
             ))}
