@@ -10,13 +10,12 @@ const ShopsHomeSkeleton = () => {
       <div className="block sm:hidden">
         <Skeleton className="w-full h-[50px] border" />
       </div>
-      <div className="lg:grid-cols-2 md:grid-cols-2 grid grid-cols-1 gap-x-6 gap-y-6 sm:mx-2 mb-10">
-        {Array(4)
+      <div className="lg:grid-cols-3 md:grid-cols-2 grid grid-cols-1 gap-x-6 gap-y-6 sm:mx-2 mb-10">
+        {Array(6)
           .fill(0)
           .map((_, i) => (
             <div key={i}>
-              <div className="grid grid-cols-3 sm:grid-cols-3 gap-1 mt-1">
-                <Skeleton className="w-full aspect-square border" />
+              <div className="grid grid-cols-3 sm:grid-cols-2 gap-1 mt-1">
                 <Skeleton className="w-full aspect-square border" />
                 <Skeleton className="w-full aspect-square border" />
               </div>
