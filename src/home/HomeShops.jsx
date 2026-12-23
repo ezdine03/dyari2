@@ -19,10 +19,10 @@ const HomeShops = () => {
   const [totalPages, setTotalPages] = useState(1);
   const [localisation, setLocalisation] = useState("Toute la Tunisie");
   const [search, setSearch] = useState("");
-  const [type, setType] = useState("");
+  const [type, setType] = useState(null);
   const limit = 10;
   const [searchParams, setSearchParams] = useSearchParams();
-  const [navbarElement, setNavbarElement] = useState(type || "");
+  const [navbarElement, setNavbarElement] = useState(null);
 
   const handleSearchChange = (value) => {
     setSearch(value);
