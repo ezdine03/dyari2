@@ -13,7 +13,7 @@ const NavBar = () => {
         <div className="h-fit sm:h-12 flex justify-between items-center w-full sm:pl-2 px-2 sm:pr-2 sm:pb-0 py-3">
           <Link to={"/"} className="flex items-end gap-1">
             <img className="w-7" src={dyari} />
-            <h1 className="text-2xl font-medium text-amber-800">Dyari</h1>
+            <h1 className="text-2xl font-medium text-amber-800">Gateaux</h1>
           </Link>
           <div>
             {user ? (

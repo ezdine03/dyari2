@@ -42,7 +42,7 @@ const DyariLogo = () => {
           {/* Center: logo */}
           <Link to={"/"} className="flex items-center gap-1">
             <img className="w-7" src={dyari} />
-            <h1 className="text-2xl font-bold text-amber-800">Dyari</h1>
+            <h1 className="text-2xl font-bold text-amber-800">Gateaux</h1>
           </Link>
           {/* Left: search icon as filter hint */}
           <Link
